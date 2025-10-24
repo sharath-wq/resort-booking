@@ -61,7 +61,6 @@ export default function BookingForm({ onSuccess }: BookingFormProps) {
     setSuccessMessage("");
 
     try {
-      // Transform data to match backend
       const payload = {
         ...data,
         guests: Number(data.guests),
@@ -75,8 +74,6 @@ export default function BookingForm({ onSuccess }: BookingFormProps) {
         "http://localhost:4000/bookings",
         payload
       );
-
-      console.log("Booking response:", response.data);
 
       setSuccessMessage(
         "Booking Confirmed! Your reservation has been received."
@@ -156,7 +153,7 @@ export default function BookingForm({ onSuccess }: BookingFormProps) {
         <Input
           id="phone"
           type="tel"
-          placeholder="+1 (555) 123-4567"
+          placeholder="Enter 10-digit mobile number"
           disabled={isLoading}
           {...register("phone")}
           className={errors.phone ? "border-red-500" : ""}

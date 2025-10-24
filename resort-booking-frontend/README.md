@@ -1,36 +1,75 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Resort Booking Frontend
+
+This is the frontend for the Resort Booking application, built with [Next.js](https://nextjs.org/). It provides a user interface for viewing and creating bookings.
+
+## Table of Contents
+
+- [Features](#features)
+- [Prerequisites](#prerequisites)
+- [Getting Started](#getting-started)
+  - [Installation](#installation)
+  - [Running the Application](#running-the-application)
+- [Available Routes](#available-routes)
+- [Technologies Used](#technologies-used)
+
+## Features
+
+- View all existing bookings in a table
+- A home page with a hero slider, services, and gallery sections
+
+## Prerequisites
+
+- [Node.js](https://nodejs.org/) (v18 or higher recommended)
 
 ## Getting Started
 
-First, run the development server:
+### Installation
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+1.  **Clone the repository:**
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+    ```bash
+    git clone https://github.com/your-username/resort-booking.git
+    cd resort-booking/resort-booking-frontend
+    ```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+2.  **Install dependencies:**
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+    ```bash
+    npm install
+    ```
 
-## Learn More
+### Running the Application
 
-To learn more about Next.js, take a look at the following resources:
+1.  **Start the frontend server:**
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+    *   **Development Mode:**
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+        ```bash
+        npm run dev
+        ```
 
-## Deploy on Vercel
+        The server will start on `http://localhost:3000`.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+    *   **Production Mode:**
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+        ```bash
+        npm run build
+        npm run start
+        ```
+
+## Available Routes
+
+The following routes are available:
+
+| Route       | Description                                     |
+| :---------- | :---------------------------------------------- |
+| `/`         | The home page                                   |
+| `/bookings` | Displays a table of all existing bookings       |
+
+## Technologies Used
+
+- [Next.js](https://nextjs.org/) - React framework for production
+- [React](https://reactjs.org/) - A JavaScript library for building user interfaces
+- [Tailwind CSS](https://tailwindcss.com/) - A utility-first CSS framework
+- [shadcn/ui](https://ui.shadcn.com/) - Re-usable components built using Radix UI and Tailwind CSS.
+- [axios](https://axios-http.com/) - Promise based HTTP client for the browser and node.js

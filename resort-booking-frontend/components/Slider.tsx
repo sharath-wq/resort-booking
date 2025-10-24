@@ -72,9 +72,6 @@ function HeroSlider() {
         <p className="text-base sm:text-lg md:text-xl lg:text-2xl mb-6 sm:mb-8 text-balance max-w-2xl px-4">
           Experience luxury and tranquility at our world-class resort
         </p>
-        {/* <button className="bg-amber-500 hover:bg-amber-600 active:bg-amber-700 text-white px-6 sm:px-8 py-2.5 sm:py-3 rounded-lg font-semibold transition-colors text-sm sm:text-base">
-          Book Now
-        </button> */}
 
         <Button onClick={() => setIsModalOpen(true)} size="lg">
           Book Now

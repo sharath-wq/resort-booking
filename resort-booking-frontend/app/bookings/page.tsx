@@ -12,7 +12,7 @@ import {
   TableHeader,
   TableRow,
 } from "@/components/ui/table";
-import Link from "next/link";
+import Header from "@/components/bookings/Header";
 
 interface Booking {
   _id: string;
@@ -70,17 +70,7 @@ export default function BookingsPage() {
     <main className="min-h-screen bg-background p-8">
       <div className="max-w-6xl mx-auto">
         {/* Header */}
-        <div className="flex items-center justify-between mb-8">
-          <div>
-            <h1 className="text-4xl font-bold text-foreground mb-2">Bookings</h1>
-            <p className="text-muted-foreground">Manage and view all hotel bookings</p>
-          </div>
-          <div className="flex gap-4">
-            <Link href="/">
-              <Button variant="outline">Back to Home</Button>
-            </Link>
-          </div>
-        </div>
+        <Header />
 
         {/* Loading / Error */}
         {loading && (
